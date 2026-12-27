@@ -39,7 +39,7 @@ Currently learning **distributed systems and agentic AI**. Most of my projects i
 
 When an AI-generated patch passes its tests, what will someone actually see on their phone? I built **Daftar** to bring that question into code review.
 
-[**Open Daftar ↗**](https://daftar-team.onrender.com/) · [Project dashboard](assets/daftar/workspace.png) · [Pixel office](assets/daftar/office.png)
+[**Open Daftar ↗**](https://daftar-team.onrender.com/) · [Source code](https://github.com/rupeshhh007/daftar) · [Project dashboard](assets/daftar/workspace.png) · [Pixel office](assets/daftar/office.png)
 
 [![Rehearsal comparing two mobile layouts and highlighting a horizontal overflow failure](assets/daftar/rehearsal.png)](assets/daftar/rehearsal.png)
 
