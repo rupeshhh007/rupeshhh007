@@ -37,17 +37,19 @@ Currently learning **distributed systems and agentic AI**. Most of my projects i
 
 ## Featured project · Daftar
 
-When an AI-generated patch passes its tests, what will someone actually see on their phone? I built **Daftar** to bring that question into code review.
+**Daftar is a shared engineering workspace where people and AI agents build software together.** I built it so a team can follow a feature from the original request through planning, implementation, testing and a GitHub draft pull request.
 
-[**Open Daftar ↗**](https://daftar-team.onrender.com/) · [Source code](https://github.com/rupeshhh007/daftar) · [Project dashboard](assets/daftar/workspace.png) · [Pixel office](assets/daftar/office.png)
+[**Open Daftar ↗**](https://daftar-team.onrender.com/) · [Source code](https://github.com/rupeshhh007/daftar) · [Architecture](https://github.com/rupeshhh007/daftar/blob/main/docs/architecture.md)
 
-[![Rehearsal comparing two mobile layouts and highlighting a horizontal overflow failure](assets/daftar/rehearsal.png)](assets/daftar/rehearsal.png)
+[![Daftar dashboard with a sample project, mission progress and a plan awaiting approval](assets/daftar/workspace.png)](https://github.com/rupeshhh007/daftar)
 
-*Rehearsal in a local build with sample data. The two captures scroll together, and the panel shows which browser checks failed.*
+A team can connect a repository, break a mission into tasks, assign owners and discuss changes. Agents work against an approved plan. The team can inspect the diff, test results and independent review before the owner publishes a draft PR.
 
-I designed the workflow around two decisions. A team approves a plan before agents work on a patch. After isolated checks and independent review, the owner decides whether to open a GitHub draft PR.
+[**Mission planning**](https://github.com/rupeshhh007/daftar/blob/main/docs/screenshots/showcase/mission.png) · [**Live Office**](assets/daftar/office.png) · [**Browser checks**](https://github.com/rupeshhh007/daftar/blob/main/services/worker/src/daftar_worker/browser_verification.py)
 
-**Under the hood** · React, TypeScript, FastAPI, PostgreSQL, Playwright and GitHub Apps. Workers claim jobs with expiring leases, and the browser can replay missed events after a disconnect.
+The engineering challenge was keeping everyone’s view consistent when a worker stops or a browser disconnects. I used PostgreSQL job leases and replayable server-sent events so the React dashboard and pixel-art Office can follow the same mission history.
+
+**React · TypeScript · FastAPI · PostgreSQL · Playwright · GitHub Apps**
 
 ---
 
