@@ -11,7 +11,7 @@
   <a href="https://linkedin.com/in/rupesh-tripathi-b62583328"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:rupeshstripathi1234@gmail.com"><img src="https://img.shields.io/badge/Email-B71929?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Rupesh" /></a>
   <a href="https://instagram.com/rup.eshhh._"><img src="https://img.shields.io/badge/Instagram-B71929?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
-  <a href="https://wordle-arena-two.vercel.app/"><img src="https://img.shields.io/badge/Play_Wordle-1D4ED8?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Play Wordle Arena" /></a>
+  <a href="https://daftar-team.onrender.com/"><img src="https://img.shields.io/badge/Open_Daftar-075550?style=for-the-badge" alt="Open Daftar" /></a>
 </p>
 
 <p align="center">
@@ -35,43 +35,21 @@ Currently learning **distributed systems and agentic AI**. Most of my projects i
 
 </details>
 
-## 🏢 Daftar — an AI engineering office
+## Featured project · Daftar
 
-<p align="center">
-  <a href="https://github.com/rupeshhh007/daftar">
-    <img src="https://raw.githubusercontent.com/rupeshhh007/daftar/main/docs/screenshots/landing_page.png" alt="Daftar landing page — an illustrated local-first AI workspace" width="92%" />
-  </a>
-</p>
+When an AI-generated patch passes its tests, what will someone actually see on their phone? I built **Daftar** to bring that question into code review.
 
-<p align="center">
-  <strong>Plan the work. Follow the agents. Keep control of the code.</strong>
-  <br />
-  A local-first engineering workspace with a living pixel-art office, project and mission dashboards, event timelines, and supervised AI coding workflows.
-</p>
+[**Open Daftar ↗**](https://daftar-team.onrender.com/) · [Project dashboard](assets/daftar/workspace.png) · [Pixel office](assets/daftar/office.png)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,python,fastapi,postgres,docker&theme=dark" alt="Daftar technology stack: React, TypeScript, Vite, Tailwind, Python, FastAPI, PostgreSQL and Docker" />
-</p>
+[![Rehearsal comparing two mobile layouts and highlighting a horizontal overflow failure](assets/daftar/rehearsal.png)](assets/daftar/rehearsal.png)
 
-<table>
-<tr>
-<td width="58%" valign="top">
-<h3>What I've built</h3>
-<ul>
-<li><b>Living office:</b> interactive isometric agent scene, movement, mini-map and status views.</li>
-<li><b>Mission backbone:</b> PostgreSQL-backed project and mission APIs, durable queued jobs and replayable server-sent events.</li>
-<li><b>Chat &amp; Build:</b> a local authorized ChatGPT-plan flow and supervised Codex coding sessions with isolated worktrees and reviewable diffs.</li>
-<li><b>Engineering boundaries:</b> migrations, generated API contracts, integration tests and explicit repository write approval.</li>
-</ul>
-<p><sub>Actively in development. Automated mission planning and some approval routes are not yet integrated on main; the README records the exact state.</sub></p>
-<p><a href="https://github.com/rupeshhh007/daftar"><img src="https://img.shields.io/badge/EXPLORE_DAFTAR-138B80?style=for-the-badge&logo=github&logoColor=white" alt="Explore Daftar repository" /></a> <a href="https://github.com/rupeshhh007/daftar/blob/main/docs/architecture.md">Architecture notes ↗</a></p>
-</td>
-<td width="42%" valign="top" align="center">
-<a href="https://github.com/rupeshhh007/daftar/blob/main/docs/evidence/04_projects_page_live_grounded.png"><img src="https://raw.githubusercontent.com/rupeshhh007/daftar/main/docs/evidence/04_projects_page_live_grounded.png" alt="Daftar projects workspace showing the project list and navigation" width="100%" /></a>
-<p><sub>Projects workspace · running application</sub></p>
-</td>
-</tr>
-</table>
+*Rehearsal in a local build with sample data. The two captures scroll together, and the panel shows which browser checks failed.*
+
+I designed the workflow around two decisions. A team approves a plan before agents work on a patch. After isolated checks and independent review, the owner decides whether to open a GitHub draft PR.
+
+**Under the hood** · React, TypeScript, FastAPI, PostgreSQL, Playwright and GitHub Apps. Workers claim jobs with expiring leases, and the browser can replay missed events after a disconnect.
+
+---
 
 ## 🎮 Wordle, with a competitive streak
 
